@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HBD LANA </title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+</head>
+
+<body style="background-image: url(https://i.ebayimg.com/images/g/BkkAAOSwZuJkESkQ/s-l1200.png) ;
+" class="flex justify-center h-screen items-center">
+
+    <div class="bg-white border px-10 py-8 border-4 border-gray-300 shadow-lg shadow-pink-300 rounded-xl text-center animate__animated
+animate__backInDown m-8 w-80" id="Kartu">
+
+        <h1 class="text-3xl">Happy Birthday</h1>
+
+        <h1 class="text-4xl text-pink-500 font-bold animate__animated animate__pulse animate__infinite">Lana</h1>
+
+        <button
+            class="p-2 bg-green-500 text-white rounded mt-5 hover:bg-green-900 transition ease-in w-full animate__animated animate__delay-1s animate__tada"
+            onclick="ubahkartu()">Klik disini</button>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@hiseb/confetti@2.1.0/dist/confetti.min.js"></script>
+    <script>
+        confetti({
+            position: { x: 0, y: 0 },	// Origin position
+            count: 100,			// Number of particles
+            size: 1,			// Size of the particles
+            velocity: 200,		// Initial particle velocity
+            fade: false			// Particles fall off the screen, or fade out
+        });
+        let kartu = document.getElementById("Kartu")
+        function ubahkartu() {
+            Kartu.innerHTML = `<h1 class="font-semibold text-wrap animate__animated animate__bounceInDown">selamat ulangtahun Lana semoga panjang umur di beri kesehatan selalu rezeki nya di limpahkan dan selalu di lindungi orang orang yang di sayang semoga kamu pulih kembali sebagai mana seperti biasanya 🥰🎉🎊
+    </h1>
+
+<h2 class="mt-3 animate__animated animate__fadeIn">- Dari : Putra Okta Alfaruq-
+    </h2>
+<button class="p-2 bg-slate-500 text-white rounded mt-5 hover:bg-slate-900 transition ease-in w-full animate__animated animate__delay-1s animate__tada" onclick="refresh()">
+    Tutup
+    </button>
+`;
+        }
+        function refresh() {
+            location.reload();
+        }
+    </script>
+</body>
+
+</html>
